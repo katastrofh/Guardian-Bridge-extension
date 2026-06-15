@@ -4,9 +4,9 @@
 
 | Name                 | Email                          |
 | -------------------- | ------------------------------ |
-| Meisam Asady Valiloo | `mavaa@connect.ust.hk     |
+| Meisam Asady Valiloo | `mavaa@connect.ust.hk`     |
 | Philip Blankenhagen  | `pbac@connect.ust.hk`     |
-| Alexandros Balla     | `aballa@connect.ust.hk |
+| Alexandros Balla     | `aballa@connect.ust.hk` |
 
 
 
