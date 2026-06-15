@@ -4,10 +4,11 @@
 
 | Name                 | Email                          |
 | -------------------- | ------------------------------ |
-| Meisam Asady Valiloo | `meisam.email@example.com`     |
-| Tilmann Bruns        | `tilmann.email@example.com`    |
-| Philip Blankenhagen  | `philip.email@example.com`     |
-| Alexandros Balla     | `alexandros.email@example.com` |
+| Meisam Asady Valiloo | `mavaa@connect.ust.hk     |
+| Philip Blankenhagen  | `pbac@connect.ust.hk`     |
+| Alexandros Balla     | `aballa@connect.ust.hk |
+
+
 
 ---
 
@@ -66,43 +67,8 @@ The prototype focuses on elderly-safe digital banking guidance.
 
 ---
 
-## Important disclaimer
 
-This is a student prototype for BOCHK Challenge 2026.
 
-It is **not** an official Bank of China (Hong Kong) product. It is not affiliated with, endorsed by, or operated by BOCHK. It is not connected to any real banking backend.
-
-Do not use this prototype for real banking decisions, real account opening, real login assistance, or real transaction confirmation.
-
-For production deployment, this concept should be implemented as a first-party bank-native module inside official mobile and web banking channels, with bank-controlled security, privacy, audit logging, and model governance.
-
----
-
-## Security note
-
-This public repository does **not** include any private API key.
-
-Users must add their own API key through the extension Options page.
-
-Never commit:
-
-* API keys
-* `.env` files
-* real banking data
-* screenshots containing credentials
-* real transfer information
-* customer personal information
-* private test builds
-
-Before pushing changes, run:
-
-```bash
-grep -RInE 'sk-[A-Za-z0-9_-]{20,}|api[_-]?key|secret|token' .
-```
-
-If a real key appears, remove it before publishing and revoke the exposed key.
-
----
 
 ## Repository structure
 
