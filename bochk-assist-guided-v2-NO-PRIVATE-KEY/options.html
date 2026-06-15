@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BOCHK 助手 — 設定 Settings</title>
+  <style>
+    * { box-sizing: border-box; font-family: system-ui, 'PingFang HK', 'Microsoft JhengHei', sans-serif; }
+    body { margin: 0; background: #f3f4f6; color: #1f2937; }
+    main { max-width: 560px; margin: 32px auto; background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; overflow: hidden; }
+    .hd { display: flex; align-items: center; gap: 10px; padding: 18px 22px; border-bottom: 1px solid #eef2f7; }
+    .hd .logo { width: 34px; height: 34px; border-radius: 9px; background: #0ea5e9; display: flex; align-items: center; justify-content: center; font-size: 19px; }
+    .hd h1 { font-size: 18px; margin: 0; }
+    form { padding: 22px; display: flex; flex-direction: column; gap: 18px; }
+    label { font-size: 14px; font-weight: 600; display: block; margin-bottom: 6px; }
+    .hint { font-size: 12px; color: #6b7280; font-weight: 400; }
+    input, select { width: 100%; padding: 11px 13px; font-size: 15px; border: 1px solid #e5e7eb; border-radius: 9px; outline: none; }
+    input:focus, select:focus { border-color: #0ea5e9; box-shadow: 0 0 0 3px rgba(14,165,233,.15); }
+    .row { display: flex; gap: 14px; } .row > div { flex: 1; }
+    .note { background: #e0f2fe; border: 1px solid #bae6fd; color: #075985; border-radius: 9px; padding: 11px 13px; font-size: 13px; line-height: 1.5; }
+    .btn { background: #0ea5e9; color: #fff; border: none; padding: 13px; font-size: 16px; font-weight: 700; border-radius: 9px; cursor: pointer; }
+    .btn:hover { background: #0284c7; }
+    .status { font-size: 14px; min-height: 20px; }
+    .status.ok { color: #16a34a; } .status.err { color: #dc2626; }
+    .adv { font-size: 13px; color: #2563eb; cursor: pointer; user-select: none; }
+    .adv-body { display: none; } .adv-body.show { display: block; }
+  </style>
+  <script type="module" crossorigin src="/chunks/options-p6SMfJT-.js"></script>
+</head>
+<body>
+  <main>
+    <div class="hd"><div class="logo">🛟</div><h1>BOCHK 助手 — 設定 Settings</h1></div>
+    <form id="cfg">
+      <div>
+        <label>AI 供應商 Provider</label>
+        <select id="provider">
+          <option value="deepseek">DeepSeek（平 cheap）</option>
+          <option value="openai">OpenAI（指引更穩定 more reliable）</option>
+          <option value="anthropic">Anthropic Claude（即將支援 coming）</option>
+        </select>
+      </div>
+      <div>
+        <label>API Key <span class="hint">— 貼上你嘅 API key（只會存喺你部機）</span></label>
+        <input id="apiKey" type="password" placeholder="sk-…" autocomplete="off" spellcheck="false">
+      </div>
+      <div>
+        <label>Model <span class="hint">— 留空用預設</span></label>
+        <input id="model" placeholder="deepseek-chat" autocomplete="off" spellcheck="false">
+      </div>
+      <div class="adv" id="advToggle">▸ 進階 Advanced（自訂 endpoint）</div>
+      <div class="adv-body" id="advBody">
+        <label>Base URL <span class="hint">— OpenAI-相容 endpoint（Together / Groq / 本地）；留空用預設</span></label>
+        <input id="baseURL" placeholder="https://api.deepseek.com" autocomplete="off" spellcheck="false">
+      </div>
+      <p class="note">💡 OpenAI 嘅 key 喺一步步指引（highlight / 帶路）會穩定啲；DeepSeek 平啲，傾偈冇問題。<br><span class="hint">OpenAI keys give more reliable step-by-step guidance; DeepSeek is cheaper and works for chat.</span></p>
+      <button class="btn" type="submit">儲存 Save</button>
+      <div class="status" id="status"></div>
+    </form>
+  </main>
+</body>
+</html>
