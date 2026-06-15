@@ -242,6 +242,8 @@ The long-term vision is to make digital banking safer and more accessible for el
 
 ## License
 
-This prototype is provided for academic and competition demonstration purposes.
+This repository is released under a custom Evaluation-Only / All Rights Reserved license.
 
-Add a license before public release if the repository will remain public.
+This means the project is public for review and demonstration, but it is not open source. You may view and run the prototype for evaluation, but you may not copy, redistribute, re-upload, modify, commercialize, or reuse it without written permission from the authors.
+
+See LICENSE.md for the full terms.
